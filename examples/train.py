@@ -65,7 +65,7 @@ class Args:
     """total timesteps of the experiments"""
     num_envs: int = 1
     """the number of parallel game environments"""
-    num_workers: int = 40
+    num_workers: int = 10
     """Number of workers running num_envs environments"""
     num_steps: int = 600
     """the number of steps to run in each environment per policy rollout"""
@@ -87,9 +87,9 @@ class Args:
     policies:dict = field(default_factory=lambda:{'agent_0':"init_ppo", 
                                                   'agent_1':"init_ppo", 
                                                   'agent_2':"init_ppo",
-                                                  'agent_3':"agent_2", 
-                                                  'agent_4':'agent_1', 
-                                                  'agent_5':'agent_0'}) #Must contain policy for every agent in pettingzooenv
+                                                  'agent_3':"init_ppo", 
+                                                  'agent_4':'init_ppo', 
+                                                  'agent_5':'init_ppo'}) #Must contain policy for every agent in pettingzooenv
     device:str="cpu"
 def make_env():
     def thunk():

@@ -2,6 +2,8 @@
 
 This repository contains the setup and training instructions for the Maritime Capture the Flag (MCTF) 2026 competition, utilizing the `pyquaticus` simulation environment and `simpleMARL` for reinforcement learning.
 
+For a short technical orientation (including how 2026 differs from 2025), see [OVERVIEW.md](OVERVIEW.md).
+
 <p align="center">
   <a href="https://www.mctf26.com/">
     <img src="https://img.shields.io/badge/Watch%20the%20Video-MCTF'26-red?style=for-the-badge&logo=youtube" alt="Watch the video"/>
